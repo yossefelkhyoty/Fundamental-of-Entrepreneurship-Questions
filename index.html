@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reyada Amal Quiz</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="container">
+        <!-- Sidebar or Header for Navigation inside main card -->
+        <div class="quiz-card glassmorphism">
+            
+            <header class="quiz-header">
+                <h1>Reyada Amal Quiz</h1>
+                <div class="progress-container">
+                    <div class="progress-text">
+                        <span id="current-q-num">1</span> / <span id="total-q-num">130</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="quiz-content" id="quiz-content">
+                <!-- Question will be rendered here -->
+                <h2 id="question-text" class="question-text">Loading question...</h2>
+                
+                <div class="options-container" id="options-container">
+                    <!-- Options will be dynamically injected -->
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="nav-btn" id="prev-btn" disabled>
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    Previous
+                </button>
+                
+                <div class="jump-container">
+                    <label for="jump-input">Go to:</label>
+                    <input type="number" id="jump-input" class="jump-input" min="1" placeholder="#">
+                    <button id="jump-btn" class="jump-btn">Go</button>
+                </div>
+
+                <button class="nav-btn primary-btn" id="next-btn">
+                    Next
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
